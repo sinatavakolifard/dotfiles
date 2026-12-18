@@ -414,4 +414,12 @@ for _, class in ipairs({
     })
 end
 
+-- File pickers (open/upload/save) from the GTK portal, e.g. Brave's upload dialog
+hl.window_rule({
+    match  = { class = "^(xdg-desktop-portal-gtk)$" },
+    float  = true,
+    size   = { "monitor_w * 0.5", "monitor_h * 0.6" },
+    center = true,
+})
+
 hl.window_rule({ match = { float = true }, border_size = 1, rounding = 8 })
