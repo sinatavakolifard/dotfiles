@@ -16,3 +16,6 @@ x-scheme-handler/https=librewolf.desktop
 
 # Text files
 text/plain=code.desktop
+
+# Folders
+inode/directory=thunar.desktop
